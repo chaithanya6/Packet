@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres_db:5432/netanalysis
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+springdoc:
+  api-docs.enabled=true
+  swagger-ui.enabled=true
+  swagger-ui.path=/swagger-ui.html
+
+
+server:
+  port: 8081
